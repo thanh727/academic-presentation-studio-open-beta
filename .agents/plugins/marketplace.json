@@ -1,0 +1,17 @@
+{
+  "name": "aps-local",
+  "plugins": [
+    {
+      "name": "academic-presentation-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/academic-presentation-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
